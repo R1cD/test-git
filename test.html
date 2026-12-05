@@ -1,2 +1,76 @@
 <!DOCTYPE html>
-<h1>这是一个h1 标题</h1>
+<html lang="en">
+<head>
+    <!-- 
+        head标签中放的是一些页面信息，不显示在浏览器窗口内 
+        除了 title 标签，这个会显示在浏览器的 tab 内
+        <meta>表示元信息标签
+     -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+        description 是写给“搜索引擎爬虫”看的文案，
+        人要在搜索结果页或 DevTools 里才能看到，页面本身永远不显示它 
+    -->
+    <meta name="description" content="面向零基础学员的 Python 入门教程，包含环境搭建、基础语法、文件操作与 3 个实战项目，附完整源码与课后练习。">
+</head>
+<body>
+    <!-- 所有在页面中显示的都放在 body 标签内 -->
+    <h1>这是一个h1 标题</h1>
+
+    <!-- target="_blank"表示在新窗口打开，否则默认是在自身窗口打开链接 -->
+    <!-- 标签内各个元素的顺序无所谓，比如下面 a 标签里 target 和 href 的顺序无所谓 -->
+    <!-- href还可以指向邮箱和手机号 -->
+    <a target="_blank" href="https://www.baidu.com">a 是链接标签</a><br>
+    <!-- href还可以指向相对路径 -->
+    <a target="_blank" href="aaa.html">a标签还可以指向相对路径，注意是【相对路径】！</a><br>
+
+    <p>p标签是段落1</p>
+    <p>p标签是段落2</p>
+    <p>p标签是段落3</p>
+
+    <!-- img是自闭和标签，src表示图片的地址，alt表示图片没出现时，显示的名字 -->
+    <img src="https://www.baidu.com/favicon.ico" alt="百度的 logo"> <br>
+
+    <!-- <br>是换行标签，自闭和标签 -->
+    <strong>strong标签是给文字加粗的,语义化标签，屏幕阅读器会加重语气，SEO 也会更看重</strong><br>
+    <b>b 标签,仅“加粗显示”，无特殊强调含义</b><br>
+
+    <em>em 标签,斜体,语气上的强调</em><br>
+    <i>i 标签,仅“斜体显示”，无强调含义</i><br>
+
+    <u>u 标签,原是纯下划线，HTML5 后表示“非文本的标注”</u><br>
+
+
+    <!-- ul 标签是无序列表，块级元素，左侧会有留白 -->
+    <ul>
+        <li>list item1</li>
+        <li>list itme2</li>
+    </ul>
+    <!-- ol 标签是有序列表，块级元素，左侧会有留白 -->
+    <ol>
+        <li>list item1</li>
+        <li>list itme2</li>
+    </ol>
+    <!-- li是列表项，ol 和 ul 可以嵌套 -->
+    <ol>
+        <li>外层 ul1</li>
+        <li>
+            <ul>
+                <li> 内层 ol1</li>
+                <li> 内层 ol2</li>
+            </ul>
+        </li>
+    </ol>
+
+    <!-- 定义列表以 <dl> 标签开始。每个自定义列表项以 <dt> 开始。每个自定义列表项的定义以 <dd> 开始。 
+        dt 就是开头，dd 可以有很多个-->
+    <dl>
+        <dt>dt标签，菜名 1，左边没留白</dt>
+        <dd>dd标签，配料 1，左边有留白</dd>
+        <dd>dd标签，配料 2，左边有留白</dd>
+    </dl>
+
+</body>
+</html>
