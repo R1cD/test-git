@@ -99,7 +99,10 @@
         <input type="radio" value="secret" name="gender" id="gender-secret"><label for="gender-secret">secret</label>
         <br>
     </form>
-
-
+    
+    <!-- method有两个枚举值
+    get，拼在 URL 后面（?key=value&key2=value2），可见、有长度限制、可被收藏/缓存，搜索、筛选、分页等读取数据
+    post，放在 HTTP 请求体（body）里，不可见、无长度限制、相对安全，登录、注册、提交表单等写入数据 -->
+    <form action="" method="post"></form> 
 </body>
 </html>
