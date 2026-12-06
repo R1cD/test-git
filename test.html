@@ -85,6 +85,15 @@
     <a href="#top">调到页面顶部</a>
     <!-- 空锚点也能回顶部 -->
     <a href="#">回到顶部</a>
-
+    
+    <!-- input 标签中，type="radio"时，name 属性必须一致，这个表示单选一个
+    label标签的意义在于让可点击的范围变大，点击 female 那几个字时，也可以被选上 -->
+    <form action="">
+        <input type="radio" value="male" name="gender">male
+        <label>
+            <input type="radio" value="female" name="gender">female
+        </label>
+        <input type="radio" value="secret" name="gender">secret
+    </form>
 </body>
 </html>
