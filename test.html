@@ -17,7 +17,7 @@
 </head>
 <body>
     <!-- 所有在页面中显示的都放在 body 标签内 -->
-    <h1>这是一个h1 标题</h1>
+    <h1 id="top">这是一个h1 标题</h1>
 
     <!-- target="_blank"表示在新窗口打开，否则默认是在自身窗口打开链接 -->
     <!-- 标签内各个元素的顺序无所谓，比如下面 a 标签里 target 和 href 的顺序无所谓 -->
@@ -77,7 +77,8 @@
     <div style="background: skyblue;">div 一号</div>
     <div style="background: pink;">div 二号</div>
     <span style="background: skyblue;">span 一号</span>
-    <span style="background: pink;">span 二号</span>
-    
+    <span style="background: pink;">span 二号</span><br>
+    <!-- a标签中的 href 还可以根据元素 id 跳到指定位置 -->
+    <a href="#top">调到页面顶部</a>
 </body>
 </html>
