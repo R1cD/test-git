@@ -108,10 +108,25 @@
     <!-- 以下是一个用提交表单打开 bing 搜索页的案例 
      input 标签内一定要加name 属性，因为这是 bing 识别搜索词的属性，不加的话只会打开 bing 的首页
      不加 button 属性也行，即回车视为提交-->
-    <form action="https://cn.bing.com/" method="get" target="_blank">
-        <input type="text" name="q">
-        <button type="submit">在 bing 搜索</button>
-    </form>
+    <!-- input 标签需要注意一个东西，type=hidden时，可以增加一些隐藏内容，在这个例子中，会带到url里 -->
+    <!-- input 标签有一大堆 type，用的时候再说 -->
+    <!-- required 表示必填， placeholder 是占位符 
+     autofocus 是自动获得焦点，也就是打开网页时光标在这个地方，但不好用-->
+    <form action="https://cn.bing.com/search" method="get" target="_blank">
+        <input type="text" name="q" required placeholder="请输入你的名字" autofocus>
+
+        <!-- 需要带上的额外信息，一个字段一行的堆叠即可 -->
+        <input type="hidden" name="ycname"  value="ycvalue">
+        <input type="hidden" name="from"    value="my-site">
+        <input type="hidden" name="version" value="1.0.0">
+        <input type="hidden" name="lang"    value="zh-CN">
+
+        <button type="submit">在 bing 搜索</button> 
+        <button type="reset">重置输入框</button> 
+        <!-- type=button没啥用，需要靠 js 来增加事件 -->
+        <button type="button">这个没啥用</button> 
+    </form>    <br>
+
 
 </body>
 </html>
