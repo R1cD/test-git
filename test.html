@@ -99,10 +99,19 @@
         <input type="radio" value="secret" name="gender" id="gender-secret"><label for="gender-secret">secret</label>
         <br>
     </form>
-    
+
     <!-- method有两个枚举值
     get，拼在 URL 后面（?key=value&key2=value2），可见、有长度限制、可被收藏/缓存，搜索、筛选、分页等读取数据
     post，放在 HTTP 请求体（body）里，不可见、无长度限制、相对安全，登录、注册、提交表单等写入数据 -->
     <form action="" method="post"></form> 
+
+    <!-- 以下是一个用提交表单打开 bing 搜索页的案例 
+     input 标签内一定要加name 属性，因为这是 bing 识别搜索词的属性，不加的话只会打开 bing 的首页
+     不加 button 属性也行，即回车视为提交-->
+    <form action="https://cn.bing.com/" method="get" target="_blank">
+        <input type="text" name="q">
+        <button type="submit">在 bing 搜索</button>
+    </form>
+
 </body>
 </html>
