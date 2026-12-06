@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>lorem</h1>
+    <h2>Lorem,ipsum.</h2>
+    <h3>Lorem, ipsum dolor.</h3>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam porro adipisci unde optio sit maxime nihil mollitia consequuntur, enim dolorem explicabo accusantium? Optio nulla atque, ducimus illo aliquam a vitae?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus voluptate nihil dignissimos! Totam, quae. Laudantium impedit vel officia harum debitis ullam reiciendis, itaque ducimus fugiat dolorem quis. Explicabo, non eum.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui, quasi?</p>
+
+    <a href="https://www.jd.com/" target="_blank">在新窗口打开京东</a>
+    <a href="mailto:someone@example.com">点我发邮件</a>
+    <a href="#page_bottom">跳到页面底部</a>
+    <a href="aaa.html" download="作业中的 html 下载文件.html">点我下载文件</a>
+    <br>
+    <img src="https://drscdn.500px.org/photo/229389427/m%3D1170/v2?user_id=7012987&webp=true&sig=196fa0c161aa562478d08571764872f7d69a346c3c0b2e12aa00e2c6414eb28b" alt="some_text">
+
+    <hr>
+    <hr>
+    
+    <em>这几种强调</em>
+    <strong>有什么</strong>
+    <b>区别？</b>
+    <u>这个？</u>
+    <i>这个?</i>
+    <br>
+    &lt;!-- 这段注释需要出现在页面里面 -->
+
+
+    <pre>      function a() {
+        return 8
+      }</pre>
+
+    
+    <hr>
+    <hr>
+
+    <ul>
+        <li>小学
+            <ol>
+                <li>一年级
+                    <ol>
+                        <li>上学期</li>
+                        <li>上学期</li>
+                    </ol>
+                </li>
+                <li>二年级</li>
+                <li>三年级</li>
+            </ol>
+        </li>
+        <li>中学</li>
+        <li>大学</li>
+    </ul>
+
+    <hr>
+    <hr>
+
+    <dl>
+        <dt>班级
+            <dd>三年二班</dd>
+        </dt>
+        <dt>老师
+            <dd>张老师</dd>
+            <dd>李老师</dd>
+            <dd>王老师</dd>
+        </dt>
+        <dt>学生
+            <dd>小明</dd>
+            <dd>豆豆</dd>
+        </dt>
+    </dl>
+    
+    <hr>
+
+    <h2>Google搜索</h2>
+    <form action="https://cn.bing.com/" target="_blank">
+        <input type="text" name="q">
+        <input type="hidden" name="ie" value="UTF-8">
+        <input type="hidden" name="sourceid" value="UTF">
+        <button type="submit">在新窗口打开搜索结果</button>
+    </form>
+    
+    <hr>
+
+    <form action="">
+        <p>个人信息调查表</p>
+        <dl>
+            <dt>性别</dt>
+            <dd>
+                <label><input type="radio" value="male" name="gender">男</label>
+                <label><input type="radio" value="female" name="gender">女</label>
+            </dd>
+            
+            <dt>年龄</dt>
+            <dd>
+                <select name="age" id="select-name">
+                    <!-- hidden：展开列表里看不到
+                    selected：显式声明“初始就选中我”（不写浏览器也会默认选第一个，但写了更明确）
+                    disabled：这一项完全不可选、不可交互——即使用户通过键盘或脚本尝试选中也无效
+                    disabled 和 hidden 的区别：
+                        hidden 只是视觉隐藏，严格说仍可能被脚本选中；
+                        disabled 是语义层面禁用。两者叠加最保险。 -->
+
+                    <!-- 这里需要注意，加了disabled后，会让 age 参数直接消失，url 不会带这里的信息，age 都不会有 -->
+                    <!-- 表单提交时，浏览器只携带满足“有 name + 没有被 disabled + 未被同名覆盖”的成功控件（successful control）。
+                    至于“值为空”和“压根不出现”是两回事。 -->
+                    <option value="" hidden selected disabled>请选择年龄</option>
+                    <optgroup label="幼儿">
+                        <option value="1-6">1-6岁</option>
+                        <option value="7-12">7-12岁</option>
+                    </optgroup>
+                    <optgroup label="少年">
+                        <option value="13-15">13-15岁</option>
+                        <option value="16-18">16-18岁</option>
+                    </optgroup>
+                    <optgroup label="青年">
+                        <option value="19-20">19-20岁</option>
+                        <option value="21-22">21-22岁</option>
+                    </optgroup>
+                </select>
+            </dd>
+
+            <dt>生日</dt>
+            <dd><input type="date" name="birthday" value="2026-01-01"></dd>
+
+            <dt>生辰</dt>
+            <dd><input type="time" name="birthtime"></dd>
+
+            <dt>照片</dt>
+            <dd>
+                <input type="file" name="avatar" id="avatar-upload" hidden>
+                <label for="avatar-upload">点我上传照片，我比文件上传按钮好看</label>
+            </dd>
+
+            <!-- <input type="text">：浏览器强制单行渲染，用户按回车不会换行，在 <form> 里通常会触发表单提交而非换行
+            <textarea>：原生支持多行输入，用户按回车产生硬换行，这些换行符会原样作为值提交给服务器 -->
+            <dt>自我介绍</dt>
+            <dd>
+                <textarea name="intro" cols="30" rows="10">&lt;/textarea></textarea>
+            </dd>
+
+
+            <!-- <fieldset>（字段集）：分组容器，把相关的表单控件（<input>、<label>、<select>、
+                <textarea> 等）包在一起，形成一个语义单元
+            <legend>（分组标题）：必须作为 <fieldset> 的第一个子元素，用来给这组控件起标题，
+                浏览器默认把它嵌在 fieldset 边框的上方
+            一个形象的比喻：<fieldset> 像一个带边框的卡片，<legend> 就是卡片的标题栏。 -->
+            <fieldset disabled>
+                <legend>这里全部禁用了</legend>
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+            </fieldset>
+        </dl>
+
+        <button>提交</button>
+        <button type="reset">重置</button>
+    </form>
+
+    <br>
+    <hr>
+    <br>
+
+    <a target="bottom-frame" href="https://cn.bing.com/" >打开必应</a>
+    <br>
+    <iframe name="bottom-frame" src="https://www.nodejs.org/" frameborder="1"></iframe>
+
+    
+
+
+
+    <div id="page_bottom">>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<< &lt;span>&lt;/span></div>
+</body>
+</html>

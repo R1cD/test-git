@@ -66,10 +66,11 @@
 
     <!-- 定义列表以 <dl> 标签开始。每个自定义列表项以 <dt> 开始。每个自定义列表项的定义以 <dd> 开始。 
         dt 就是开头，dd 可以有很多个-->
+        <!-- dt 先闭合再写 dd，dd 不能嵌套在 dt 里面 -->
     <dl>
         <dt>dt标签，菜名 1，左边没留白</dt>
-        <dd>dd标签，配料 1，左边有留白</dd>
-        <dd>dd标签，配料 2，左边有留白</dd>
+            <dd>dd标签，配料 1，左边有留白</dd>
+            <dd>dd标签，配料 2，左边有留白</dd>
     </dl>
 
     <!-- div 和 span 标签它们本身没有任何语义，是“纯容器”
@@ -91,6 +92,7 @@
     label标签的意义在于让可点击的范围变大，点击 female 那几个字时，也可以被选上 
     以下 female 和 secret 是 label 标签的两种写法，一种是直接括起来（female）;
     一种是通过 id 指向(secret)-->
+    <!-- 这里注意 label 包裹的范围，每个选项都要分别包裹，并非一个 label 标签全部包裹 -->
     <form action="">
         <input type="radio" value="male" name="gender">male <br>
         <label>
